@@ -1,0 +1,96 @@
+[
+    {
+        "opcode": "defineBlockFunction",
+        "blockType": "HAT",
+        "text": "Define opcode [OPCODENAME]",
+        "arguments": {
+            "OPCODENAME": {
+                "type": "STRING",
+                "defaultValue": "opcode_name"
+            }
+        }
+    },
+    {
+        "opcode": "getArgumentValue",
+        "blockType": "REPORTER",
+        "text": "get argument value [NAME]",
+        "arguments": {
+            "NAME": {
+                "type": "STRING",
+                "defaultValue": "ARGUMENTNAME"
+            }
+        }
+    },
+    {
+        "opcode": "checkFunctionAvailability",
+        "blockType": "BOOLEAN",
+        "text": " is opcode [NAME] available?",
+        "arguments": {
+            "NAME": {
+                "type": "STRING",
+                "defaultValue": "motion_steps"
+            }
+        }
+    },
+    {
+        "opcode": "executeBranchBlocks",
+        "blockType": "COMMAND",
+        "text": "[ACTIONTYPE] branch [BRANCHNUMBER]'s blocks",
+        "arguments": {
+            "ACTIONTYPE": {
+                "type": "STRING",
+                "menu": "loopBranch"
+            },
+            "BRANCHNUMBER": {
+                "type": "NUMBER",
+                "defaultValue": 1
+            }
+        }
+    },
+    {
+        "opcode": "returnResult",
+        "blockType": "COMMAND",
+        "text": "return [RESULT]",
+        "isTerminal": true,
+        "arguments": {
+            "RESULT": {
+                "type": "STRING",
+                "defaultValue": "result"
+            }
+        }
+    },
+    {
+        "opcode": "runningUnsandboxed",
+        "blockType": "BOOLEAN",
+        "disableMonitor": true,
+        "text": "is unsandboxed?"
+    },
+    {
+        "opcode": "boolean",
+        "blockType": "BOOLEAN",
+        "text": "[BOOL]",
+        "disableMonitor": true,
+        "arguments": {
+            "BOOL": {
+                "type": "STRING",
+                "menu": "bool"
+            }
+        }
+    },
+    {
+        "opcode": "scratch_cast",
+        "blockType": "REPORTER",
+        "text": "convert [VALUE] to [CAST]",
+        "disableMonitor": true,
+        "arguments": {
+            "VALUE": {
+                "type": "STRING",
+                "defaultValue": "VALUE"
+            },
+            "CAST": {
+                "type": "STRING",
+                "menu": "cast"
+            }
+        }
+    }
+]

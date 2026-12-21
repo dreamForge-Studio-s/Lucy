@@ -1,0 +1,28 @@
+{
+    "dreamForgeJSTools_evaluateExpression": {
+        "singleLine": true,
+        "code": [
+            "try {",
+            "new Function('a', `return ",
+            "[RAW_CODE]",
+            "`)();",
+            "} catch (e) {",
+            "console.error(`Error: ${e.message}`);",
+            "}"
+        ]
+    },
+    "dreamForgeJSTools_evaluateResult": {
+        "singleLine": true,
+        "code": [
+            "() => {",
+            "try {",
+            "return new Function('a', `return ",
+            "[RAW_CODE]",
+            "`)();",
+            "} catch (e) {",
+            "console.error(`Error: ${e.message}`);",
+            "}",
+            "}"
+        ]
+    }
+}

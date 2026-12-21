@@ -1,0 +1,65 @@
+[
+    {
+        "opcode": "defineExtensionHat",
+        "blockType": "HAT",
+        "text": "define extension [NAME]",
+        "branchCount": 1,
+        "arguments": {
+            "NAME": {
+                "type": "STRING",
+                "defaultValue": "MyCoolAndAwesomeExtension"
+            }
+        }
+    },
+    {
+        "opcode": "setMetaData",
+        "blockType": "COMMAND",
+        "text": "set extension [METATAG] to [VALUE]",
+        "arguments": {
+            "METATAG": {
+                "type": "STRING",
+                "menu": "metaData"
+            },
+            "VALUE": {
+                "type": "STRING",
+                "defaultValue": "Default Value"
+            }
+        }
+    },
+    {
+        "opcode": "defineExtensionMenus",
+        "blockType": "HAT",
+        "text": "define menus"
+    },
+    {
+        "opcode": "generateMenu",
+        "blockType": "CONDITIONAL",
+        "text": "Define [RAW_MENUNAME] and [REPORTERS]",
+        "branchCount": 1,
+        "arguments": {
+            "RAW_MENUNAME": {
+                "type": "STRING",
+                "defaultValue": "Menu Name"
+            },
+            "REPORTERS": {
+                "type": "STRING",
+                "menu": "Reporters"
+            }
+        }
+    },
+    {
+        "opcode": "createListItem",
+        "blockType": "COMMAND",
+        "text": "create menu with [NAME] and [VALUE]",
+        "arguments": {
+            "NAME": {
+                "type": "STRING",
+                "defaultValue": "Item"
+            },
+            "VALUE": {
+                "type": "STRING",
+                "defaultValue": "Value"
+            }
+        }
+    }
+]

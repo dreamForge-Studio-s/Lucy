@@ -1,0 +1,57 @@
+{
+    "metaData": {
+        "acceptReporters": false,
+        "items": [
+            {
+                "text": "ID",
+                "value": "id"
+            },
+            {
+                "text": "Name",
+                "value": "name"
+            },
+            {
+                "text": "Extension icon",
+                "value": "blockIconURI"
+            },
+            {
+                "text": "Primary Color",
+                "value": "color1"
+            },
+            {
+                "text": "Secondairy Color",
+                "value": "color2"
+            },
+            {
+                "text": "Tertiary Color",
+                "value": "color3"
+            },
+            {
+                "text": "Documentation Link",
+                "value": "docsURI"
+            }
+        ]
+    },
+    "definitionTypes": {
+        "acceptReporters": false,
+        "items": [
+            {
+                "text": "Extension meta data",
+                "value": "emd"
+            }
+        ]
+    },
+    "Reporters": {
+        "acceptReporters": false,
+        "items": [
+            {
+                "text": "Accept Reporter Blocks",
+                "value": "true"
+            },
+            {
+                "text": "Deny Reporter Blocks",
+                "value": "false"
+            }
+        ]
+    }
+}

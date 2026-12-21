@@ -1,0 +1,60 @@
+{
+    "getArgumentValue": {
+        "singleLine": true,
+        "code": [
+            "args[",
+            "[NAME]",
+            "] || args"
+        ]
+    },
+    "returnResult": {
+        "singleLine": true,
+        "code": [
+            "return ",
+            "[RESULT]"
+        ]
+    },
+    "executeBranchBlocks": {
+        "singleLine": true,
+        "code": [
+            "util.startBranch(",
+            "[BRANCHNUMBER]",
+            ", ",
+            "[ACTIONTYPE]",
+            ");"
+        ]
+    },
+    "checkFunctionAvailability": {
+        "singleLine": true,
+        "dependencies": [
+            "runtime"
+        ],
+        "code": [
+            "!String(this.runtime.getOpcodeFunction('",
+            "[NAME]",
+            "')) === 'undefined'\n"
+        ]
+    },
+    "runningUnsandboxed": {
+        "singleLine": true,
+        "code": [
+            "Scratch.extensions.unsandboxed"
+        ]
+    },
+    "boolean": {
+        "singleLine": true,
+        "code": [
+            "[BOOL]"
+        ]
+    },
+    "scratch_cast": {
+        "singleLine": true,
+        "code": [
+            "Scratch.Cast.",
+            "[CAST]",
+            "(",
+            "[VALUE]",
+            ")"
+        ]
+    }
+}

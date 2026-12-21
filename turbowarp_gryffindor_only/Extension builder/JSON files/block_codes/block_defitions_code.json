@@ -1,0 +1,61 @@
+{
+    "setMetaDataBlocks": {
+        "singleLine": true,
+        "code": [
+            "[METATAG]",
+            ": ",
+            "[VALUE]",
+            ","
+        ]
+    },
+    "generateBlockMetaData": {
+        "singleLine": false,
+        "code": [
+            "arguments: {",
+            "[SUBSTACK]",
+            "},"
+        ]
+    },
+    "buildBlockType": {
+        "singleLine": true,
+        "code": [
+            "[TYPE]"
+        ]
+    },
+    "defineArguments": {
+        "singleLine": true,
+        "code": [
+            "[RAW_NAME]",
+            ": {",
+            "  type: ",
+            "[TYPE]",
+            ", ",
+            "[INPUT]",
+            "  : ",
+            "[DEFAULT]",
+            "},"
+        ]
+    },
+    "defineImageArguments": {
+        "singleLine": true,
+        "code": [
+            "[NAME]",
+            ": {",
+            "  type: ",
+            "Scratch.ArgumentType.IMAGE",
+            ", ",
+            "  dataURI: ",
+            "[IMAGE]",
+            ", ",
+            "  width: ",
+            "[WIDTH]",
+            ", ",
+            "  height: ",
+            "[HEIGHT]",
+            ", ",
+            "  alt: ",
+            "[ALT]",
+            "},"
+        ]
+    }
+}

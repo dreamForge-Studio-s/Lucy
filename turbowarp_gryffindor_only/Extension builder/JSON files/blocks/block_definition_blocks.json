@@ -1,0 +1,100 @@
+[
+    {
+        "opcode": "defineExtensionBlock",
+        "blockType": "HAT",
+        "text": "define block"
+    },
+    {
+        "opcode": "generateBlockMetaData",
+        "blockType": "CONDITIONAL",
+        "text": "Define [DEFINITIONTYPE]",
+        "branchCount": 1,
+        "arguments": {
+            "DEFINITIONTYPE": {
+                "type": "STRING",
+                "menu": "definitionTypes"
+            }
+        }
+    },
+    {
+        "opcode": "defineArguments",
+        "blockType": "COMMAND",
+        "text": "Define argument [RAW_NAME] as [TYPE] with [INPUT] [DEFAULT]",
+        "arguments": {
+            "RAW_NAME": {
+                "type": "STRING",
+                "defaultValue": "Argument Name"
+            },
+            "TYPE": {
+                "type": "STRING",
+                "menu": "argumentTypes"
+            },
+            "DEFAULT": {
+                "type": "STRING",
+                "defaultValue": "Default Value"
+            },
+            "INPUT": {
+                "type": "STRING",
+                "menu": "argumentDropdownTypes"
+            }
+        }
+    },
+    {
+        "opcode": "defineImageArguments",
+        "blockType": "COMMAND",
+        "text": "Define image argument [NAME] with image [IMAGE] size [WIDTH] x [HEIGHT] altText [ALT] flipRTL [FLIP]",
+        "arguments": {
+            "NAME": {
+                "type": "STRING",
+                "defaultValue": "Argument Name"
+            },
+            "WIDTH": {
+                "type": "NUMBER",
+                "defaultValue": 100
+            },
+            "HEIGHT": {
+                "type": "NUMBER",
+                "defaultValue": 100
+            },
+            "IMAGE": {
+                "type": "STRING",
+                "defaultValue": "Image URL"
+            },
+            "ALT": {
+                "type": "STRING",
+                "defaultValue": "Alt Text"
+            },
+            "FLIP": {
+                "type": "menu",
+                "menu": "flipRTL"
+            }
+        }
+    },
+    {
+        "opcode": "buildBlockType",
+        "blockType": "REPORTER",
+        "text": "blockType [TYPE]",
+        "disableMonitor": true,
+        "arguments": {
+            "TYPE": {
+                "type": "STRING",
+                "menu": "blockTypes"
+            }
+        }
+    },
+    {
+        "opcode": "setMetaDataBlocks",
+        "blockType": "COMMAND",
+        "text": "set block [METATAG] to [VALUE]",
+        "arguments": {
+            "METATAG": {
+                "type": "STRING",
+                "menu": "metaData"
+            },
+            "VALUE": {
+                "type": "STRING",
+                "defaultValue": "Default Value"
+            }
+        }
+    }
+]

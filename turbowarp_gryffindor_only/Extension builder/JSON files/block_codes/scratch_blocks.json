@@ -1,0 +1,62 @@
+{
+    "control_repeat": {
+        "singleLine": true,
+        "code": [
+            "for (let i = 0; i < ",
+            "[TIMES]",
+            "; i++) {",
+            "[SUBSTACK]",
+            "}"
+        ]
+    },
+    "control_forever": {
+        "singleLine": false,
+        "code": [
+            "while (true) {",
+            "[SUBSTACK]",
+            "}"
+        ]
+    },
+    "control_if": {
+        "singleLine": true,
+        "code": [
+            "if (",
+            "[CONDITION]",
+            ") {",
+            "[SUBSTACK]",
+            "}"
+        ]
+    },
+    "control_if_else": {
+        "singleLine": true,
+        "code": [
+            "if (",
+            "[CONDITION]",
+            ") {",
+            "[SUBSTACK]",
+            "} else {",
+            "[SUBSTACK2]",
+            "}"
+        ]
+    },
+    "control_repeat_until": {
+        "singleLine": true,
+        "code": [
+            "while (!(",
+            "[CONDITION]",
+            ")) {",
+            "[SUBSTACK]",
+            "}"
+        ]
+    },
+    "control_while": {
+        "singleLine": true,
+        "code": [
+            "while (",
+            "[CONDITION]",
+            ") {",
+            "[SUBSTACK]",
+            "}"
+        ]
+    }
+}

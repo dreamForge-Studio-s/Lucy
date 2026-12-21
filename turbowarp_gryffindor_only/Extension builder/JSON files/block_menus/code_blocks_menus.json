@@ -1,0 +1,53 @@
+{
+    "loopBranch": {
+        "acceptReporters": false,
+        "items": [
+            {
+                "text": "Execute",
+                "value": "false"
+            },
+            {
+                "text": "Loop",
+                "value": "true"
+            }
+        ]
+    },
+    "bool": {
+        "acceptReporters": false,
+        "items": [
+            {
+                "text": "False",
+                "value": "false"
+            },
+            {
+                "text": "True",
+                "value": "true"
+            },
+            {
+                "text": "Null",
+                "value": "null"
+            },
+            {
+                "text": "Undefined",
+                "value": "undefined"
+            }
+        ]
+    },
+    "cast": {
+        "acceptReporters": false,
+        "items": [
+            {
+                "text": "String",
+                "value": "toString"
+            },
+            {
+                "text": "Number",
+                "value": "toNumber"
+            },
+            {
+                "text": "Boolean",
+                "value": "toBoolean"
+            }
+        ]
+    }
+}

@@ -1,0 +1,136 @@
+{
+    "blockTypes": {
+        "acceptReporters": false,
+        "items": [
+            {
+                "text": "Command",
+                "value": "Scratch.BlockType.COMMAND"
+            },
+            {
+                "text": "Reporter",
+                "value": "Scratch.BlockType.REPORTER"
+            },
+            {
+                "text": "Boolean",
+                "value": "Scratch.BlockType.BOOLEAN"
+            },
+            {
+                "text": "Conditional",
+                "value": "Scratch.BlockType.CONDITIONAL"
+            },
+            {
+                "text": "Loop",
+                "value": "Scratch.BlockType.LOOP"
+            },
+            {
+                "text": "Hat",
+                "value": "Scratch.BlockType.HAT"
+            },
+            {
+                "text": "Event",
+                "value": "Scratch.BlockType.EVENT"
+            }
+        ]
+    },
+    "argumentTypes": {
+        "acceptReporters": false,
+        "items": [
+            {
+                "text": "String",
+                "value": "Scratch.ArgumentType.STRING"
+            },
+            {
+                "text": "Number",
+                "value": "Scratch.ArgumentType.NUMBER"
+            },
+            {
+                "text": "Boolean",
+                "value": "Scratch.ArgumentType.BOOLEAN"
+            },
+            {
+                "text": "Angle",
+                "value": "Scratch.ArgumentType.ANGLE"
+            },
+            {
+                "text": "Color",
+                "value": "Scratch.ArgumentType.COLOR"
+            },
+            {
+                "text": "Matrix",
+                "value": "Scratch.ArgumentType.MATRIX"
+            },
+            {
+                "text": "Note",
+                "value": "Scratch.ArgumentType.NOTE"
+            }
+        ]
+    },
+    "flipRTL": {
+        "acceptReporters": false,
+        "items": [
+            {
+                "text": "True",
+                "value": "true"
+            },
+            {
+                "text": "False",
+                "value": "false"
+            }
+        ]
+    },
+    "metaData": {
+        "acceptReporters": false,
+        "items": [
+            {
+                "text": "Opcode",
+                "value": "opcode"
+            },
+            {
+                "text": "Type",
+                "value": "blockType"
+            },
+            {
+                "text": "Text",
+                "value": "text"
+            },
+            {
+                "text": "Branch Count",
+                "value": "branchCount"
+            },
+            {
+                "text": "Is Terminal?",
+                "value": "isTerminal"
+            },
+            {
+                "text": "Block icon",
+                "value": "blockIconURI"
+            },
+            {
+                "text": "Monitor Disabled?",
+                "value": "disableMonitor"
+            }
+        ]
+    },
+    "argumentDropdownTypes": {
+        "acceptReporters": false,
+        "items": [
+            {
+                "text": "Default Value",
+                "value": "defaultValue"
+            },
+            {
+                "text": "Menu",
+                "value": "menu"
+            }
+        ]
+    },
+    "definitionTypes": {
+        "acceptReporters": false,
+        "items": [
+            {
+                "text": "Block arguments",
+                "value": "bargs"
+            }
+        ]
+    }
+}
